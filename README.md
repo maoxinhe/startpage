@@ -12,16 +12,13 @@
 
 ## 同线仓库
 
-- [`Catkinr.github.io`](https://github.com/maoxinhe/Catkinr.github.io) — —
-- [`bbc.github.io`](https://github.com/maoxinhe/bbc.github.io) — —
 - [`site-hub`](https://github.com/maoxinhe/site-hub) — 个人聚合工作台：下载站/错误报告/工单/模组更新/博客/Wiki
 - [`site-mail`](https://github.com/maoxinhe/site-mail) — 喵科大企业邮官网 — @camzy.tech 域名邮箱
-- [`site-main`](https://github.com/maoxinhe/site-main) — 喵科大 Camzy 官方网站 / Official site of MiaoKeDa Camzy (
+- [`site-main`](https://github.com/maoxinhe/site-main) — 喵科大 Camzy 官方网站 / Official site of MiaoKeDa Cam…
 - [`site-start`](https://github.com/maoxinhe/site-start) — 喵科大起始页（柠檬魔改）
 - [`site-wiki`](https://github.com/maoxinhe/site-wiki) — 喵科大服务站 · 团队运维手册与AI知识库 (VitePress)
-- [`site-wiki-internal`](https://github.com/maoxinhe/site-wiki-internal) — 基于 VuePress + Plume 的 Wiki，部署到 Cloudflare Workers
+- [`site-wiki-internal`](https://github.com/maoxinhe/site-wiki-internal) — 基于 VuePress + Plume 的 Wiki，部署到 Cloudflare Work…
 
----
 
 - 分类索引：[`MaoKeDei/repo-map`](https://github.com/MaoKeDei/repo-map)
 - 命名约定：`<产品线>-<角色>`；第三方项目保留上游名称并打 `third-party-fork`
